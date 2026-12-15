@@ -47,12 +47,28 @@ import { RoomEnvironment } from './RoomEnvironment.js';
   scene.add(group);
 
   let baseY = 0.55;
+  let targetX = 0;
   function layout() {
-    const w = canvas.clientWidth || window.innerWidth;
-    if (w < 768) { group.scale.setScalar(0.6); baseY = 1.3; }
-    else { group.scale.setScalar(1); baseY = 0.55; }
+    const w = hero.clientWidth || window.innerWidth;
+    const h = hero.clientHeight || window.innerHeight;
+    const rtl = (document.documentElement.dir || 'rtl') === 'rtl';
+    if (w < 900) {
+      // mobile/tablet: ring floats above the centered copy
+      group.scale.setScalar(w < 600 ? 0.46 : 0.6);
+      baseY = h / w > 1.6 ? 1.55 : 1.35;
+      targetX = 0;
+    } else {
+      // desktop: copy on the start side, ring on the end side
+      const aspect = w / h;
+      group.scale.setScalar(Math.min(1.0, 0.78 + (aspect - 1.3) * 0.15));
+      baseY = 0.1;
+      const side = Math.min(3.4, 1.5 * aspect);
+      targetX = rtl ? -side : side;
+    }
   }
   layout();
+  group.position.x = targetX;
+  window.addEventListener('safwa:dir', () => { layout(); });
 
   const key = new THREE.DirectionalLight(0xfff2cf, 2.2);
   key.position.set(4, 6, 6);
@@ -89,6 +105,7 @@ import { RoomEnvironment } from './RoomEnvironment.js';
     group.rotation.y += 0.0035;
     group.rotation.x += ((0.5 + targetRX) - group.rotation.x) * 0.04;
     group.position.y = baseY + Math.sin(t * 0.8) * 0.1;
+    group.position.x += (targetX - group.position.x) * 0.06;
     group.rotation.z += (targetRY - group.rotation.z) * 0.04;
     gem.rotation.y += 0.012;
     renderer.render(scene, camera);

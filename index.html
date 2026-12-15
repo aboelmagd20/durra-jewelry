@@ -2,97 +2,227 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>الصفوة | El Safwa Gold</title>
-<meta name="description" content="الصفوة، ذهب ومجوهرات. مختارات من أرقى المشغولات الذهبية بصياغة متقنة.">
+<meta name="description" content="الصفوة، ذهب ومجوهرات. مختارات من أرقى المشغولات الذهبية عيار ٢١ و١٨ بصياغة يدوية متقنة.">
+<meta name="theme-color" content="#0b0a08">
+<meta property="og:title" content="الصفوة | El Safwa Gold">
+<meta property="og:description" content="مختارات من أرقى المشغولات الذهبية بصياغة متقنة وذوق يليق بأجمل لحظاتك.">
+<meta property="og:image" content="photos/hero.jpg">
+<meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='11' y='11' width='10' height='10' fill='%23d8b45a' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/tajawal-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="photos/hero.jpg" as="image">
 <link rel="stylesheet" href="assets/app.css">
 </head>
 <body>
 <div class="safwa" data-theme="dark" id="safwa">
-  <header class="safwa-top">
-    <div class="safwa-brand">
-      <span class="safwa-brand-name" data-i18n="brand">الصفوة</span>
-      <span class="safwa-brand-sub" data-i18n="brandLatin">EL SAFWA</span>
-    </div>
-    <div class="safwa-toggles" dir="ltr">
-      <button type="button" class="safwa-toggle" id="langBtn">EN</button>
-      <button type="button" class="safwa-toggle" id="themeBtn">الوضع الفاتح</button>
+  <a class="skip" href="#main" data-i18n="skip">تخطَّ إلى المحتوى</a>
+
+  <!-- ===== Header ===== -->
+  <header class="nav" id="nav">
+    <div class="nav-in">
+      <a class="brand" href="#top" aria-label="الصفوة">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand">الصفوة</span>
+          <span class="brand-sub" data-i18n="brandLatin">EL SAFWA</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#about" data-i18n="navAbout">من نحن</a>
+        <a href="#collections" data-i18n="navCollections">المجموعات</a>
+        <a href="#craft" data-i18n="navCraft">الصنعة</a>
+        <a href="#contact" data-i18n="navContact">تواصل</a>
+      </nav>
+      <div class="nav-tools">
+        <button type="button" class="chip" id="langBtn" aria-label="Language">EN</button>
+        <button type="button" class="chip chip-icon" id="themeBtn" aria-label="Theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        </button>
+        <a class="btn btn-solid btn-sm nav-cta" href="#contact" data-i18n="navCta">زورونا</a>
+        <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+      </div>
     </div>
   </header>
 
-  <section class="safwa-hero">
-    <img class="safwa-hero-img" src="photos/hero.jpg" alt="قلادة ذهبية على خلفية داكنة">
-    <div class="safwa-hero-overlay"></div>
-    <canvas class="safwa-hero3d" id="hero3d" aria-hidden="true"></canvas>
-    <div class="safwa-hero-content">
-      <p class="safwa-hero-eyebrow hero-anim" style="animation-delay:0.15s" data-i18n="heroEyebrow">ذهب ومجوهرات</p>
-      <h1 class="safwa-hero-title hero-anim" style="animation-delay:0.35s" data-i18n="heroTitle">الصفوة</h1>
-      <div class="safwa-hero-rule hero-anim" style="animation-delay:0.55s"></div>
-      <p class="safwa-hero-sub hero-anim" style="animation-delay:0.7s" data-i18n="heroSub">قطع من الذهب تُصاغ لتُروى</p>
-      <p class="safwa-hero-text hero-anim" style="animation-delay:0.85s" data-i18n="heroText">مختارات من أرقى المشغولات الذهبية، بصياغة متقنة وذوق يليق بأجمل لحظاتك.</p>
-      <div class="safwa-hero-ctas hero-anim" style="animation-delay:1.05s">
-        <a class="safwa-btn safwa-btn-solid" href="#collections" data-i18n="heroCta1">اكتشف المجموعات</a>
-        <a class="safwa-btn safwa-btn-line" href="#contact" data-i18n="heroCta2">تواصل معنا</a>
+  <!-- ===== Mobile drawer ===== -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <nav class="drawer-links">
+      <a href="#about"><em>01</em><span data-i18n="navAbout">من نحن</span></a>
+      <a href="#collections"><em>02</em><span data-i18n="navCollections">المجموعات</span></a>
+      <a href="#craft"><em>03</em><span data-i18n="navCraft">الصنعة</span></a>
+      <a href="#contact"><em>04</em><span data-i18n="navContact">تواصل</span></a>
+    </nav>
+    <div class="drawer-foot">
+      <a class="btn btn-solid" href="tel:+201000000000" data-i18n="callBtn">اتصل الآن</a>
+      <a class="btn btn-line" href="https://wa.me/201000000000" target="_blank" rel="noreferrer" data-i18n="waBtn">راسلنا واتساب</a>
+    </div>
+  </div>
+
+  <main id="main">
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <img class="hero-img" src="photos/hero.jpg" alt="" fetchpriority="high">
+    <div class="hero-shade"></div>
+    <canvas class="hero3d" id="hero3d" aria-hidden="true"></canvas>
+    <div class="hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow hero-anim" style="--d:.15s"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">ذهب ومجوهرات</span></p>
+        <h1 class="hero-title hero-anim" style="--d:.3s" data-i18n="heroTitle">الصفوة</h1>
+        <p class="hero-sub hero-anim" style="--d:.5s" data-i18n="heroSub">قطع من الذهب تُصاغ لتُروى</p>
+        <p class="hero-text hero-anim" style="--d:.65s" data-i18n="heroText">مختارات من أرقى المشغولات الذهبية، بصياغة متقنة وذوق يليق بأجمل لحظاتك.</p>
+        <div class="hero-ctas hero-anim" style="--d:.8s">
+          <a class="btn btn-solid" href="#collections"><span data-i18n="heroCta1">اكتشف المجموعات</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+          <a class="btn btn-line btn-glass" href="#contact" data-i18n="heroCta2">تواصل معنا</a>
+        </div>
+      </div>
+      <ul class="hero-facts hero-anim" style="--d:1s" id="heroFacts"></ul>
+    </div>
+    <a class="scroll-cue" href="#features" aria-label="Scroll"><span></span></a>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <!-- ===== Features ===== -->
+  <section class="features" id="features"><div class="wrap features-grid" id="featuresGrid"></div></section>
+
+  <!-- ===== About ===== -->
+  <section class="about section" id="about">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <div class="frame"><img src="photos/about.jpg" alt="امرأة ترتدي قلائد ذهبية متعددة" data-i18n-alt="aboutAlt" loading="lazy"></div>
+        <div class="about-badge">
+          <strong data-i18n="badgeBig">٢١</strong>
+          <span data-i18n="badgeSmall">قيراط · بضمان الصفوة</span>
+        </div>
+      </div>
+      <div class="about-body">
+        <p class="label reveal"><em>01</em><span data-i18n="aboutLabel">من نحن</span></p>
+        <h2 class="title reveal" style="--d:.08s" data-i18n="aboutTitle">الصفوة… اسم يليق بالذهب</h2>
+        <p class="p reveal" style="--d:.16s" data-i18n="aboutP1">الصفوة محل ذهب ومجوهرات يجمع بين أصالة الصنعة وذوق العصر. نختار كل قطعة بعناية، من المشغولات اليومية الخفيفة إلى أطقم المناسبات الفخمة.</p>
+        <blockquote class="quote reveal" style="--d:.24s" data-i18n="aboutP2">هنا الذهب ليس معدنًا فقط، بل ذكرى تُقتنى وهدية تُروى.</blockquote>
+        <ul class="pillars reveal" style="--d:.32s" id="pillars"></ul>
       </div>
     </div>
   </section>
 
-  <div class="safwa-marquee" aria-hidden="true">
-    <div class="safwa-marquee-track" id="marquee"></div>
+  <!-- ===== Collections ===== -->
+  <section class="gallery section" id="collections">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label reveal"><em>02</em><span data-i18n="galleryLabel">من أعمالنا</span></p>
+          <h2 class="title reveal" style="--d:.08s" data-i18n="galleryTitle">مجموعات مختارة</h2>
+        </div>
+        <p class="p sec-lead reveal" style="--d:.16s" data-i18n="galleryLead">من القطعة اليومية الخفيفة لأطقم المناسبات — كل مجموعة متاحة في المحل بأوزان وأعيرة مختلفة.</p>
+      </div>
+      <div class="bento" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Craft ===== -->
+  <section class="craft section" id="craft">
+    <div class="wrap craft-grid">
+      <div class="craft-body">
+        <p class="label reveal"><em>03</em><span data-i18n="craftLabel">الصنعة</span></p>
+        <h2 class="title reveal" style="--d:.08s" data-i18n="craftTitle">من يد الصائغ إلى يدك</h2>
+        <p class="p reveal" style="--d:.16s" data-i18n="craftP">كل قطعة في الصفوة تمر بمراحل دقيقة: اختيار الخامة، التشكيل، ثم التشطيب اليدوي، حتى تصل إليك كما يجب أن يكون الذهب.</p>
+        <ol class="steps" id="craftList"></ol>
+      </div>
+      <div class="craft-media reveal">
+        <div class="frame"><img src="photos/craft.jpg" alt="صائغ يشكّل قطعة مجوهرات في الورشة" data-i18n-alt="craftAlt" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Promise band ===== -->
+  <section class="promise">
+    <div class="wrap promise-in reveal">
+      <span class="gem" aria-hidden="true"></span>
+      <p class="promise-text" data-i18n="promise">“الوزن والعيار بيتفحصوا قدامك، وكل قطعة بضمان الصفوة.”</p>
+      <span class="promise-by" data-i18n="promiseBy">وعد الصفوة</span>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="contact section" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-intro">
+        <p class="label reveal"><em>04</em><span data-i18n="contactLabel">تواصل معنا</span></p>
+        <h2 class="title reveal" style="--d:.08s" data-i18n="contactTitle">في انتظارك</h2>
+        <p class="p reveal" style="--d:.16s" data-i18n="contactLead">شرّفنا في المحل أو ابعتلنا على واتساب، وهنساعدك تختار القطعة المناسبة للمناسبة والميزانية.</p>
+        <div class="contact-ctas reveal" style="--d:.24s">
+          <a class="btn btn-solid" href="tel:+201000000000" data-i18n="callBtn">اتصل الآن</a>
+          <a class="btn btn-line" href="https://wa.me/201000000000" target="_blank" rel="noreferrer" data-i18n="waBtn">راسلنا واتساب</a>
+        </div>
+      </div>
+      <div class="contact-cards">
+        <div class="ccard reveal">
+          <span class="ccard-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg></span>
+          <div><span class="ccard-label" data-i18n="addressLabel">العنوان</span><span class="ccard-value" data-i18n="address">١٢ شارع الجمهورية، وسط البلد، القاهرة</span></div>
+        </div>
+        <a class="ccard reveal" style="--d:.08s" href="tel:+201000000000">
+          <span class="ccard-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+          <div><span class="ccard-label" data-i18n="phoneLabel">تليفون وواتساب</span><span class="ccard-value" dir="ltr"><bdi data-i18n="phone">0100 000 0000</bdi></span></div>
+        </a>
+        <div class="ccard reveal" style="--d:.16s">
+          <span class="ccard-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+          <div><span class="ccard-label" data-i18n="hoursLabel">مواعيد العمل</span><span class="ccard-value" data-i18n="hours">يوميًا من ١٠ صباحًا حتى ١٠ مساءً</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text"><span class="brand-name" data-i18n="brand">الصفوة</span><span class="brand-sub" data-i18n="brandLatin">EL SAFWA</span></span></a>
+        <p class="footer-tag" data-i18n="footerTag">ذهب ومجوهرات بصياغة تليق بلحظاتك.</p>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footerNav">روابط</h3>
+        <a href="#about" data-i18n="navAbout">من نحن</a>
+        <a href="#collections" data-i18n="navCollections">المجموعات</a>
+        <a href="#craft" data-i18n="navCraft">الصنعة</a>
+        <a href="#contact" data-i18n="navContact">تواصل</a>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footerVisit">زورونا</h3>
+        <span data-i18n="address">١٢ شارع الجمهورية، وسط البلد، القاهرة</span>
+        <span data-i18n="hours">يوميًا من ١٠ صباحًا حتى ١٠ مساءً</span>
+        <a href="tel:+201000000000" dir="ltr"><bdi data-i18n="phone">0100 000 0000</bdi></a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© <span id="year">2026</span> <span data-i18n="footerBrand">الصفوة، ذهب ومجوهرات</span></span>
+      <span class="footer-note" data-i18n="demoNote">نسخة عرض تجريبية: بيانات العنوان والتواصل لحين اعتمادها من المحل.</span>
+      <span class="footer-note" data-i18n="credit">الصور عبر Pexels</span>
+    </div>
+  </footer>
+
+  <!-- floating WhatsApp + mobile action bar -->
+  <a class="fab" href="https://wa.me/201000000000" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M8.8 8.3c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .6.5l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6a6 6 0 0 0 2.9 2.5c.3.1.4.1.6-.1l.7-.8c.2-.2.3-.2.6-.1l1.6.8c.3.1.4.2.4.4 0 .5-.2 1.2-.8 1.5-.5.3-1.4.6-3.2-.1a9.4 9.4 0 0 1-4.3-4c-.6-1-.8-2-.5-2.8z" class="fill"/></svg>
+  </a>
+  <div class="mbar" id="mbar">
+    <a href="tel:+201000000000" class="mbar-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span data-i18n="callBtn">اتصل الآن</span></a>
+    <a href="https://wa.me/201000000000" target="_blank" rel="noreferrer" class="mbar-btn mbar-gold"><span data-i18n="waBtn">راسلنا واتساب</span></a>
   </div>
 
-  <section class="safwa-features" id="features"></section>
+  <button type="button" class="totop" id="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 
-  <section class="safwa-about" id="about">
-    <div class="safwa-about-media reveal">
-      <img src="photos/about.jpg" alt="امرأة ترتدي قلائد ذهبية متعددة" data-i18n-alt="aboutAlt">
-    </div>
-    <div class="safwa-about-body">
-      <p class="safwa-label reveal" data-i18n="aboutLabel">من نحن</p>
-      <h2 class="safwa-title reveal" style="transition-delay:0.1s" data-i18n="aboutTitle">الصفوة… اسم يليق بالذهب</h2>
-      <p class="safwa-p reveal" style="transition-delay:0.2s" data-i18n="aboutP1">الصفوة محل ذهب ومجوهرات يجمع بين أصالة الصنعة وذوق العصر. نختار كل قطعة بعناية، من المشغولات اليومية الخفيفة إلى أطقم المناسبات الفخمة.</p>
-      <p class="safwa-p safwa-p-gold reveal" style="transition-delay:0.3s" data-i18n="aboutP2">هنا الذهب ليس معدنًا فقط، بل ذكرى تُقتنى وهدية تُروى.</p>
-    </div>
-  </section>
-
-  <section class="safwa-gallery" id="collections">
-    <p class="safwa-label reveal" data-i18n="galleryLabel">من أعمالنا</p>
-    <h2 class="safwa-title reveal" style="transition-delay:0.1s" data-i18n="galleryTitle">مجموعات مختارة</h2>
-    <div class="safwa-gallery-grid" id="galleryGrid"></div>
-  </section>
-
-  <section class="safwa-craft">
-    <div class="safwa-craft-body">
-      <p class="safwa-label reveal" data-i18n="craftLabel">الصنعة</p>
-      <h2 class="safwa-title reveal" style="transition-delay:0.1s" data-i18n="craftTitle">من يد الصائغ إلى يدك</h2>
-      <p class="safwa-p reveal" style="transition-delay:0.2s" data-i18n="craftP">كل قطعة في الصفوة تمر بمراحل دقيقة: اختيار الخامة، التشكيل، ثم التشطيب اليدوي، حتى تصل إليك كما يجب أن يكون الذهب.</p>
-      <ul class="safwa-craft-list reveal" style="transition-delay:0.3s" id="craftList"></ul>
-    </div>
-    <div class="safwa-craft-media reveal">
-      <img src="photos/craft.jpg" alt="صائغ يشكّل قطعة مجوهرات في الورشة" data-i18n-alt="craftAlt">
-    </div>
-  </section>
-
-  <section class="safwa-contact" id="contact">
-    <p class="safwa-label reveal" data-i18n="contactLabel">تواصل معنا</p>
-    <h2 class="safwa-title reveal" style="transition-delay:0.1s" data-i18n="contactTitle">في انتظارك</h2>
-    <div class="safwa-contact-rows reveal" style="transition-delay:0.2s">
-      <div class="safwa-contact-row"><span class="safwa-contact-label" data-i18n="addressLabel">العنوان</span><span class="safwa-contact-value" data-i18n="address">١٢ شارع الجمهورية، وسط البلد، القاهرة</span></div>
-      <div class="safwa-contact-row"><span class="safwa-contact-label" data-i18n="phoneLabel">تليفون وواتساب</span><span class="safwa-contact-value" dir="ltr"><bdi data-i18n="phone">0100 000 0000</bdi></span></div>
-      <div class="safwa-contact-row"><span class="safwa-contact-label" data-i18n="hoursLabel">مواعيد العمل</span><span class="safwa-contact-value" data-i18n="hours">يوميًا من ١٠ صباحًا حتى ١٠ مساءً</span></div>
-    </div>
-    <div class="safwa-contact-ctas reveal" style="transition-delay:0.3s">
-      <a class="safwa-btn safwa-btn-solid" id="callBtn" href="tel:+201000000000" data-i18n="callBtn">اتصل الآن</a>
-      <a class="safwa-btn safwa-btn-line" id="waBtn" href="https://wa.me/201000000000" target="_blank" rel="noreferrer" data-i18n="waBtn">راسلنا واتساب</a>
-    </div>
-  </section>
-
-  <footer class="safwa-footer">
-    <div class="safwa-footer-brand" data-i18n="footerBrand">الصفوة، ذهب ومجوهرات</div>
-    <p class="safwa-footer-note" data-i18n="demoNote">نسخة عرض تجريبية: بيانات العنوان والتواصل لحين اعتمادها من المحل.</p>
-    <p class="safwa-footer-credit" data-i18n="credit">الصور عبر Pexels</p>
-  </footer>
+  <!-- lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
 </div>
 <script type="importmap">{"imports":{"three":"./assets/three.module.js"}}</script>
 <script src="assets/app.js"></script>
