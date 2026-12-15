@@ -18,10 +18,10 @@ const COPY = {
   ar: {
     dir: 'rtl',
     skip: 'تخطَّ إلى المحتوى',
-    brand: 'الصفوة', brandLatin: 'EL SAFWA',
+    brand: 'دُرّة', brandLatin: 'DURRA',
     langBtn: 'EN',
     navAbout: 'من نحن', navCollections: 'المجموعات', navCraft: 'الصنعة', navContact: 'تواصل', navCta: 'زورونا',
-    heroEyebrow: 'ذهب ومجوهرات', heroTitle: 'الصفوة', heroSub: 'قطع من الذهب تُصاغ لتُروى',
+    heroEyebrow: 'ذهب ومجوهرات', heroTitle: 'دُرّة', heroSub: 'قطع من الذهب تُصاغ لتُروى',
     heroText: 'مختارات من أرقى المشغولات الذهبية، بصياغة متقنة وذوق يليق بأجمل لحظاتك.',
     heroCta1: 'اكتشف المجموعات', heroCta2: 'تواصل معنا',
     heroFacts: [
@@ -31,15 +31,15 @@ const COPY = {
     ],
     marquee: ['ذهب عيار ٢١', 'ذهب عيار ١٨', 'صياغة يدوية', 'تصميمات حصرية', 'هدايا ومناسبات', 'شبكة وخطوبة'],
     features: [
-      { i: 'shield', t: 'ذهب مضمون', d: 'عيار ٢١ و١٨ بضمان الصفوة' },
+      { i: 'shield', t: 'ذهب مضمون', d: 'عيار ٢١ و١٨ بضمان دُرّة' },
       { i: 'hand', t: 'صياغة يدوية', d: 'تفاصيل تُشكَّل بأيدي صُنّاع مهرة' },
       { i: 'spark', t: 'تشكيلة متجددة', d: 'موديلات جديدة طوال الموسم' },
     ],
-    aboutLabel: 'من نحن', aboutTitle: 'الصفوة… اسم يليق بالذهب',
-    aboutP1: 'الصفوة محل ذهب ومجوهرات يجمع بين أصالة الصنعة وذوق العصر. نختار كل قطعة بعناية، من المشغولات اليومية الخفيفة إلى أطقم المناسبات الفخمة.',
+    aboutLabel: 'من نحن', aboutTitle: 'دُرّة… اسم يليق بالذهب',
+    aboutP1: 'دُرّة محل ذهب ومجوهرات يجمع بين أصالة الصنعة وذوق العصر. نختار كل قطعة بعناية، من المشغولات اليومية الخفيفة إلى أطقم المناسبات الفخمة.',
     aboutP2: 'هنا الذهب ليس معدنًا فقط، بل ذكرى تُقتنى وهدية تُروى.',
-    aboutAlt: 'امرأة ترتدي قلائد ذهبية متعددة',
-    badgeBig: '٢١', badgeSmall: 'قيراط · بضمان الصفوة',
+    aboutAlt: 'قلادة ذهبية على خلفية داكنة', heroAlt: 'قلائد ذهبية متعددة الطبقات',
+    badgeBig: '٢١', badgeSmall: 'قيراط · بضمان دُرّة',
     pillars: [
       { b: 'أصالة', s: 'صنعة متوارثة' },
       { b: 'ذوق', s: 'تصميم عصري' },
@@ -56,33 +56,33 @@ const COPY = {
       { name: 'هدايا', alt: 'أقراط ذهبية فاخرة فوق علبة خشبية على حرير' },
     ],
     craftLabel: 'الصنعة', craftTitle: 'من يد الصائغ إلى يدك',
-    craftP: 'كل قطعة في الصفوة تمر بمراحل دقيقة: اختيار الخامة، التشكيل، ثم التشطيب اليدوي، حتى تصل إليك كما يجب أن يكون الذهب.',
+    craftP: 'كل قطعة في دُرّة تمر بمراحل دقيقة: اختيار الخامة، التشكيل، ثم التشطيب اليدوي، حتى تصل إليك كما يجب أن يكون الذهب.',
     craftSteps: [
       { t: 'اختيار الخامة', d: 'ذهب عيار ٢١ و١٨ بيتفحص عياره ووزنه قدامك.' },
       { t: 'التشكيل', d: 'كل تفصيلة بتتشكل بإيد صنايعية مهرة.' },
       { t: 'التشطيب والتفصيل', d: 'تشطيب يدوي لكل قطعة، وتعديل حسب طلبك.' },
     ],
     craftAlt: 'صائغ يشكّل قطعة مجوهرات في الورشة',
-    promise: '“الوزن والعيار بيتفحصوا قدامك، وكل قطعة بضمان الصفوة.”', promiseBy: 'وعد الصفوة',
+    promise: '“الوزن والعيار بيتفحصوا قدامك، وكل قطعة بضمان دُرّة.”', promiseBy: 'وعد دُرّة',
     contactLabel: 'تواصل معنا', contactTitle: 'في انتظارك',
     contactLead: 'شرّفنا في المحل أو ابعتلنا على واتساب، وهنساعدك تختار القطعة المناسبة للمناسبة والميزانية.',
-    addressLabel: 'العنوان', address: '١٢ شارع الجمهورية، وسط البلد، القاهرة',
+    addressLabel: 'العنوان', address: '٤٥ شارع التسعين، التجمع الخامس، القاهرة الجديدة',
     phoneLabel: 'تليفون وواتساب', phone: '0100 000 0000',
     hoursLabel: 'مواعيد العمل', hours: 'يوميًا من ١٠ صباحًا حتى ١٠ مساءً',
     callBtn: 'اتصل الآن', waBtn: 'راسلنا واتساب',
     footerTag: 'ذهب ومجوهرات بصياغة تليق بلحظاتك.', footerNav: 'روابط', footerVisit: 'زورونا',
-    footerBrand: 'الصفوة، ذهب ومجوهرات',
-    demoNote: 'نسخة عرض تجريبية: بيانات العنوان والتواصل لحين اعتمادها من المحل.',
+    footerBrand: 'دُرّة، ذهب ومجوهرات',
+    demoNote: 'نسخة عرض تجريبية: الاسم والبيانات للعرض فقط.',
     credit: 'الصور عبر Pexels',
-    docTitle: 'الصفوة | El Safwa Gold',
+    docTitle: 'دُرّة | Durra Jewelry',
   },
   en: {
     dir: 'ltr',
     skip: 'Skip to content',
-    brand: 'El Safwa', brandLatin: 'الصفوة',
+    brand: 'Durra', brandLatin: 'دُرّة',
     langBtn: 'ع',
     navAbout: 'About', navCollections: 'Collections', navCraft: 'Craft', navContact: 'Contact', navCta: 'Visit us',
-    heroEyebrow: 'Gold & Jewelry', heroTitle: 'El Safwa', heroSub: 'Gold, crafted to be told',
+    heroEyebrow: 'Gold & Jewelry', heroTitle: 'Durra', heroSub: 'Gold, crafted to be told',
     heroText: 'A curated selection of fine gold jewelry, finished with care and made for your brightest moments.',
     heroCta1: 'Explore collections', heroCta2: 'Contact us',
     heroFacts: [
@@ -92,15 +92,15 @@ const COPY = {
     ],
     marquee: ['21k gold', '18k gold', 'Handcrafted', 'Exclusive designs', 'Gifts & occasions', 'Engagement sets'],
     features: [
-      { i: 'shield', t: 'Guaranteed gold', d: '21k and 18k, backed by El Safwa' },
+      { i: 'shield', t: 'Guaranteed gold', d: '21k and 18k, backed by Durra' },
       { i: 'hand', t: 'Handcrafted', d: 'Details shaped by skilled artisans' },
       { i: 'spark', t: 'Always new', d: 'Fresh designs all season' },
     ],
     aboutLabel: 'About us', aboutTitle: 'A name worthy of gold',
-    aboutP1: 'El Safwa is a gold and jewelry shop where traditional craft meets modern taste. Every piece is chosen with care, from light everyday wear to statement sets for big occasions.',
+    aboutP1: 'Durra is a gold and jewelry shop where traditional craft meets modern taste. Every piece is chosen with care, from light everyday wear to statement sets for big occasions.',
     aboutP2: 'Here, gold is not just a metal. It is a keepsake and a story.',
-    aboutAlt: 'Woman wearing layered gold necklaces',
-    badgeBig: '21k', badgeSmall: 'Backed by El Safwa',
+    aboutAlt: 'Gold necklace on a dark background', heroAlt: 'Layered gold necklaces',
+    badgeBig: '21k', badgeSmall: 'Backed by Durra',
     pillars: [
       { b: 'Heritage', s: 'Inherited craft' },
       { b: 'Taste', s: 'Modern design' },
@@ -117,25 +117,25 @@ const COPY = {
       { name: 'Gifts', alt: 'Ornate gold earrings over a wooden box on silk' },
     ],
     craftLabel: 'Craftsmanship', craftTitle: 'From the jeweler’s hand to yours',
-    craftP: 'Every El Safwa piece passes through careful stages: selecting the material, shaping it, then hand-finishing, until it reaches you the way gold should be.',
+    craftP: 'Every Durra piece passes through careful stages: selecting the material, shaping it, then hand-finishing, until it reaches you the way gold should be.',
     craftSteps: [
       { t: 'Choosing the gold', d: '21k and 18k, purity and weight checked in front of you.' },
       { t: 'Shaping', d: 'Every detail formed by skilled hands.' },
       { t: 'Finishing & fitting', d: 'Hand-finished piece by piece, adjusted to your order.' },
     ],
     craftAlt: 'Jeweler crafting a piece at the workbench',
-    promise: '“Weighed and tested in front of you — every piece backed by El Safwa.”', promiseBy: 'The El Safwa promise',
+    promise: '“Weighed and tested in front of you — every piece backed by Durra.”', promiseBy: 'The Durra promise',
     contactLabel: 'Contact', contactTitle: 'We are waiting for you',
     contactLead: 'Visit the shop or message us on WhatsApp, and we will help you find the right piece for the occasion and budget.',
-    addressLabel: 'Address', address: '12 El Gomhoreya St, Downtown, Cairo',
+    addressLabel: 'Address', address: '45 El Tesaeen St, Fifth Settlement, New Cairo',
     phoneLabel: 'Phone & WhatsApp', phone: '0100 000 0000',
     hoursLabel: 'Opening hours', hours: 'Daily, 10 am to 10 pm',
     callBtn: 'Call now', waBtn: 'WhatsApp us',
     footerTag: 'Gold and jewelry, crafted for your moments.', footerNav: 'Links', footerVisit: 'Visit us',
-    footerBrand: 'El Safwa, Gold & Jewelry',
-    demoNote: 'Demo preview: address and contact details are placeholders until the shop confirms them.',
+    footerBrand: 'Durra, Gold & Jewelry',
+    demoNote: 'Demo preview: brand name and details are for display only.',
     credit: 'Photos via Pexels',
-    docTitle: 'El Safwa Gold | الصفوة',
+    docTitle: 'Durra Jewelry | دُرّة',
   },
 };
 
@@ -144,9 +144,9 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } },
 };
 
-let lang = store.get('safwa-lang') === 'en' ? 'en' : 'ar';
-let theme = store.get('safwa-theme') === 'light' ? 'light' : 'dark';
-const safwa = document.getElementById('safwa');
+let lang = store.get('durra-lang') === 'en' ? 'en' : 'ar';
+let theme = store.get('durra-theme') === 'light' ? 'light' : 'dark';
+const site = document.getElementById('site');
 const $ = (id) => document.getElementById(id);
 const el = (tag, cls, html) => { const n = document.createElement(tag); if (cls) n.className = cls; if (html != null) n.innerHTML = html; return n; };
 const toLatinDigits = (s) => s;
@@ -229,8 +229,8 @@ function applyLang(revealed) {
   const c = COPY[lang];
   document.documentElement.lang = lang;
   document.documentElement.dir = c.dir;
-  safwa.dir = c.dir;
-  safwa.lang = lang;
+  site.dir = c.dir;
+  site.lang = lang;
   document.title = c.docTitle;
   document.querySelectorAll('[data-i18n]').forEach((n) => {
     const key = n.getAttribute('data-i18n');
@@ -243,23 +243,22 @@ function applyLang(revealed) {
   $('langBtn').textContent = c.langBtn;
   renderDynamic(c, revealed);
   if (revealed) observeReveals();
-  window.dispatchEvent(new CustomEvent('safwa:dir', { detail: c.dir }));
 }
 
 function applyTheme() {
-  safwa.setAttribute('data-theme', theme);
+  site.setAttribute('data-theme', theme);
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.content = theme === 'dark' ? '#0b0a08' : '#faf6ec';
 }
 
 $('langBtn').addEventListener('click', () => {
   lang = lang === 'ar' ? 'en' : 'ar';
-  store.set('safwa-lang', lang);
+  store.set('durra-lang', lang);
   applyLang(true);
 });
 $('themeBtn').addEventListener('click', () => {
   theme = theme === 'dark' ? 'light' : 'dark';
-  store.set('safwa-theme', theme);
+  store.set('durra-theme', theme);
   applyTheme();
 });
 
@@ -267,12 +266,12 @@ $('themeBtn').addEventListener('click', () => {
 const burger = $('burger');
 const drawer = $('drawer');
 function setMenu(open) {
-  safwa.classList.toggle('menu-open', open);
+  site.classList.toggle('menu-open', open);
   document.body.classList.toggle('lock', open);
   burger.setAttribute('aria-expanded', String(open));
   drawer.setAttribute('aria-hidden', String(!open));
 }
-burger.addEventListener('click', () => setMenu(!safwa.classList.contains('menu-open')));
+burger.addEventListener('click', () => setMenu(!site.classList.contains('menu-open')));
 drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
 window.addEventListener('resize', () => { if (window.innerWidth >= 900) setMenu(false); });
 
@@ -285,7 +284,7 @@ function onScroll() {
   const y = window.scrollY;
   const heroH = window.innerHeight * 0.6;
   nav.classList.toggle('scrolled', y > 30);
-  nav.classList.toggle('hide', y > heroH && y > lastY + 4 && !safwa.classList.contains('menu-open'));
+  nav.classList.toggle('hide', y > heroH && y > lastY + 4 && !site.classList.contains('menu-open'));
   if (y < lastY - 4) nav.classList.remove('hide');
   const nearEnd = window.innerHeight + y > document.documentElement.scrollHeight - 140;
   mbar.classList.toggle('show', y > heroH && !nearEnd);
@@ -362,7 +361,7 @@ function observeReveals() {
 }
 
 $('year').textContent = new Date().getFullYear();
-safwa.classList.add('js');
+site.classList.add('js');
 applyTheme();
 applyLang(false);
 observeReveals();
